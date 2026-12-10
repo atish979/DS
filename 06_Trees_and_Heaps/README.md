@@ -6,9 +6,9 @@ Project implementations that use hierarchical trees, Binary Search Trees (BSTs),
 
 | Project | Main data structures |
 |---|---|
-| [10 — Smart File and Folder Management](10_Smart_File_and_Folder_Management/) | General tree, BST, max-heap / priority queue |
-| [11 — AI-Based Job Recruitment](11_AI_Job_Recruitment/) | BST, max-heap / priority queue, queue |
-| [12 — Smart Warehouse Inventory](12_Warehouse_Inventory/) | BST, min-heap / priority queue, queue |
+| [Smart File and Folder Management](Smart_File_and_Folder_Management/) | General tree, BST, max-heap / priority queue |
+| [AI-Based Job Recruitment](AI_Job_Recruitment/) | BST, max-heap / priority queue, queue |
+| [Smart Warehouse Inventory](Warehouse_Inventory/) | BST, min-heap / priority queue, queue |
 
 ## Concepts to revise
 - Tree terminology: root, parent, child, leaf, subtree, height

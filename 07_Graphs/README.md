@@ -6,9 +6,9 @@ Graph-based projects that represent locations as vertices and connections as wei
 
 | Project | Algorithms |
 |---|---|
-| [13 — Smart City Road Navigation](13_Smart_City_Navigation/) | BFS, DFS, Dijkstra, Prim |
-| [14 — Airline Route Management](14_Airline_Route_Management/) | BFS, DFS, Dijkstra, Prim |
-| [15 — Courier Route Optimization](15_Courier_Route_Optimization/) | BFS, Dijkstra, Kruskal |
+| [Smart City Road Navigation](Smart_City_Navigation/) | BFS, DFS, Dijkstra, Prim |
+| [Airline Route Management](Airline_Route_Management/) | BFS, DFS, Dijkstra, Prim |
+| [Courier Route Optimization](Courier_Route_Optimization/) | BFS, Dijkstra, Kruskal |
 
 ## Quick algorithm guide
 
